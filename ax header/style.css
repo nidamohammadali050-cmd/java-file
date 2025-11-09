@@ -1,0 +1,12 @@
+.content {
+    background-image:url(assests/images/027794b6fb625927274c63eed8183b6a0b35ebe0.jpg);
+    height: 100vh;
+    background-position: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-evenly;
+    
+
+
+}
